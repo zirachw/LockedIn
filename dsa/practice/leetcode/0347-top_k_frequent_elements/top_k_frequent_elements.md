@@ -1,4 +1,4 @@
-# 347. Top K Frequent Elements
+# [347. Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/)
 
 > [Array], [Hash Table], [Divide and Conquer], [Sorting], [Heap (Priority Queue)], [Bucket Sort], [Counting], [Quickselect]
 
