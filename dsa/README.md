@@ -25,5 +25,6 @@ Books and pages to learn from.
 
 - [Pemrograman Kompetitif Dasar](https://toki.id/buku-pemrograman-kompetitif-dasar/) for the basics, in Indonesian
 - [Competitive Programmer's Handbook](https://cses.fi/book/book.pdf) for the next step
+- [Competitive Programming 4](https://cpbook.net/) by Steven Halim, Felix Halim, and Suhendry Effendy for ICPC preparation
 - [cp-algorithms](https://cp-algorithms.com/) for a single algorithm
 - [DevDocs](https://devdocs.io/cpp/) for the C++ standard library
