@@ -1,0 +1,31 @@
+author: zirachw
+language: en
+code:
+  lang: cpp
+  filename_template: '{{ .Id | padWithZero 4 }}-{{ .Slug | toUnderscore }}'
+  separate_description_file: true
+  cpp:
+    out_dir: dsa/practice/leetcode
+    cxx: g++
+    cxxflags: -O2 -std=c++17
+    # Start from an empty file, with no class and an empty main.
+    modifiers:
+      - script: |
+          function modify(code) { return "\n"; }
+    blocks:
+      - name: header
+        template: "// {{ .Question.Url }}\n"
+      - name: beforeBeforeMarker
+        template: "#include <bits/stdc++.h>\nusing namespace std;\n"
+      - name: afterAfterMarker
+        template: "int main() {\n\n}\n"
+leetcode:
+  site: https://leetcode.com
+  credentials:
+    # Read the login from environment variables only.
+    from:
+      - cookies
+contest:
+  out_dir: dsa/contest/leetcode
+editor:
+  use: none
