@@ -1,4 +1,4 @@
-# 242. Valid Anagram
+# [242. Valid Anagram](https://leetcode.com/problems/valid-anagram/)
 
 > [Hash Table], [String], [Sorting]
 
